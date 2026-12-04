@@ -1,0 +1,62 @@
+# Unity: generated, machine-specific folders (Unity rebuilds them)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+.utmp/
+*.log
+ExportedObj/
+.consulo/
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# Asset Store tools plugin
+/[Aa]ssets/AssetStoreTools*
+
+# IDE / generated project files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Crash reports and builds
+sysinfo.txt
+crashlytics-build.properties
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Gradle / Android
+.gradle/
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Personal Claude Code settings (shared settings go in .claude/settings.json)
+.claude/settings.local.json
